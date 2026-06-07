@@ -1,0 +1,27 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "flux7"
+version = "0.1.0"
+description = "Governance infrastructure for AI agents — mesh + memory + audit"
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.10"
+dependencies = [
+    "flux7-mesh>=0.1.0",
+    "flux7-memory>=0.4.0",
+]
+
+[project.optional-dependencies]
+audit = ["flux7-audit>=0.1.0"]
+anthropic = ["anthropic>=0.50.0"]
+all = ["flux7-audit>=0.1.0", "anthropic>=0.50.0"]
+
+[project.urls]
+Homepage = "https://docs.flux7.art"
+Repository = "https://github.com/KTCrisis/flux7-meta"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/flux7"]
