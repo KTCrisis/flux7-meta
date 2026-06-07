@@ -3,8 +3,8 @@
 Governance infrastructure for AI agents.
 
 ```bash
-pip install flux7           # mesh + memory
-pip install flux7[all]      # + audit + Claude API support
+pip install flux7              # mesh + memory
+pip install flux7[anthropic]   # + Claude API support
 ```
 
 ## Packages
@@ -13,7 +13,6 @@ pip install flux7[all]      # + audit + Claude API support
 |---|---|
 | [flux7-mesh](https://github.com/KTCrisis/flux7-mesh) | Policy engine and governance sidecar for AI agent tool calls |
 | [flux7-memory](https://github.com/KTCrisis/flux7-memory) | Governed memory substrate for multi-agent systems |
-| [flux7-audit](https://github.com/KTCrisis/audit7) | RAG-powered code audit agent |
 
 ## Quick start
 
